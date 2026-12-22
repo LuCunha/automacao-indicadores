@@ -2,6 +2,8 @@
 
 Ciclo diário de dados para o **Grupo Nimbora**, uma empresa fictícia. Todas as fontes, nomes e números são simulados. Projeto pessoal, desenvolvido com apoio de ferramentas de IA.
 
+Inspirado em rotinas que desenvolvo no dia a dia, recriado do zero com empresa e dados fictícios. Nenhum dado ou acesso real foi utilizado.
+
 ## O que faz
 
 1. Gera os arquivos de três fontes fictícias: ERP Orion, TMS Vega e Portal Aurora.
