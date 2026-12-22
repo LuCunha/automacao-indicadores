@@ -31,7 +31,7 @@ def montar(linhas, hoje=None):
     return (f'<!doctype html><meta charset="utf-8"><body style="font-family:Segoe UI,Arial;color:#0b1f4d">'
             f"<h2>Grupo Nimbora: resumo de {hoje:%d/%m/%Y}</h2><table><tr>{cartoes}</tr></table>"
             f"<h3>Pendentes por região</h3><table cellpadding='4'>{tabela}</table>"
-            f"<p><small>Empresa fictícia, dados inventados.</small></p></body>")
+            f"<p><small>Empresa fictícia, dados simulados.</small></p></body>")
 
 
 def executar(base=BASE):

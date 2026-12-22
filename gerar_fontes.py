@@ -1,4 +1,4 @@
-"""Cria os arquivos de entrada da demonstração. Todos os dados são inventados.
+"""Cria os arquivos de entrada da demonstração. Todos os dados são simulados.
 
     python gerar_fontes.py
 

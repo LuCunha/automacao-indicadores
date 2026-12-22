@@ -1,6 +1,6 @@
 # Automação de indicadores (demonstração)
 
-Ciclo diário de dados para o **Grupo Nimbora**, uma empresa fictícia. Todas as fontes, nomes e números são inventados. Projeto pessoal, desenvolvido com apoio de ferramentas de IA.
+Ciclo diário de dados para o **Grupo Nimbora**, uma empresa fictícia. Todas as fontes, nomes e números são simulados. Projeto pessoal, desenvolvido com apoio de ferramentas de IA.
 
 ## O que faz
 
